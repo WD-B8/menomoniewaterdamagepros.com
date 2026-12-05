@@ -1,0 +1,21 @@
+{
+ "name": "Menomonie Water Damage Pros",
+ "short_name": "Menomonie Water Damage",
+ "description": "24/7 water damage restoration in Menomonie, WI",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#C4122F",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
